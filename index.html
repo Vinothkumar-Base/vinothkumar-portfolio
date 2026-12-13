@@ -20,7 +20,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 h1,h2,h3,.hd{font-family:"Chakra Petch",Inter,sans-serif;letter-spacing:.01em}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1120px;margin:auto;padding:0 22px}
-section{padding:92px 0;border-top:1px solid var(--line);position:relative}
+section{padding:60px 0;border-top:1px solid var(--line);position:relative}
 h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:10px}
 .eyebrow{font:600 .72rem "Chakra Petch",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .eyebrow::before{content:"";width:28px;height:2px;background:var(--acc)}
@@ -86,7 +86,7 @@ h1 span{background:linear-gradient(95deg,var(--acc2),var(--acc));-webkit-backgro
 .bring li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--acc2);transform:rotate(45deg)}
 .bring li strong{color:var(--ink)}
 /* timeline */
-.tl{max-width:840px;margin:auto;position:relative;padding-left:34px}
+.tl{max-width:none;margin:auto;position:relative;padding-left:34px}
 .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:0;width:2px;background:repeating-linear-gradient(var(--line) 0 8px,transparent 8px 14px)}
 .job{position:relative;margin-bottom:34px}
 .job::before{content:"";position:absolute;left:-34px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
@@ -101,7 +101,7 @@ h1 span{background:linear-gradient(95deg,var(--acc2),var(--acc));-webkit-backgro
 .kpi{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
 .kpi b{font:700 1.9rem "Chakra Petch",sans-serif;color:var(--acc2);display:block;line-height:1.1}
 .kpi small{color:var(--mute);font-size:.76rem}
-.curve{width:100%;margin:6px 0 14px}
+.curve{width:100%;max-width:460px;display:block;margin:6px auto 14px}
 .curve .ar{fill:url(#ca)}.curve .ln{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 2s ease}
 .in .curve .ln{stroke-dashoffset:0}
 .curve text{fill:var(--mute);font-size:9px;font-family:Inter,sans-serif}.curve circle{fill:var(--acc)}
@@ -121,7 +121,9 @@ h1 span{background:linear-gradient(95deg,var(--acc2),var(--acc));-webkit-backgro
 .seg i.f{background:var(--acc2)}.seg i.f:nth-last-child(-n+4){background:var(--acc)}
 .sk{margin-bottom:22px;font-size:.9rem}.sk div:first-child{display:flex;justify-content:space-between;gap:12px}
 .sk em{font-style:normal;color:var(--acc);font:600 .76rem "Chakra Petch",sans-serif;white-space:nowrap}
-.cert{margin-bottom:14px;padding:16px}.cert b{font-size:.94rem}
+.cert{margin-bottom:14px;padding:16px}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.certs .cert{margin:0}.certs .cert:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:520px){.certs{grid-template-columns:1fr}}.cert b{font-size:.94rem}
 .cert .m{color:var(--acc2);font-size:.76rem;margin:2px 0 6px}.cert p{color:var(--mute);font-size:.82rem}
 h3.sh{font-size:1.15rem;margin-bottom:22px}
 /* ethos / auto */
@@ -216,7 +218,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
  </div>
 </div></section>
 
-<section id="education" style="padding:70px 0"><div class="wrap"><div class="center"><div class="eyebrow">Qualifications</div><h2>Education</h2></div>
+<section id="education" style="padding:44px 0"><div class="wrap"><div class="center"><div class="eyebrow">Qualifications</div><h2>Education</h2></div>
  <div class="grid2" style="margin-top:30px"><div class="card rv"><h3 style="font-size:1.15rem">MSc Business Analytics</h3><p style="color:var(--mute);font-size:.92rem">University College Cork, Ireland · 2025 · Second Class Honours, Grade 1 (2:1)</p></div><div class="card rv"><h3 style="font-size:1.15rem">BE Mechanical Engineering</h3><p style="color:var(--mute);font-size:.92rem">Anna University, India · 2020</p></div></div>
 </div></section>
 
@@ -250,12 +252,12 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
    <div class="sk"><div><span>Tableau &amp; Power BI (DAX, Modeling)</span><em>PROFICIENT</em></div><div class="seg" data-l="15"></div></div>
    <div class="sk"><div><span>Excel (Power Query, Pivot Tables)</span><em>EXPERT</em></div><div class="seg" data-l="19"></div></div>
    <div class="sk"><div><span>Requirements Gathering &amp; Stakeholder Management</span><em>EXPERT</em></div><div class="seg" data-l="18"></div></div></div>
-  <div><h3 class="sh hd">Professional Certifications</h3>
+  <div><h3 class="sh hd">Professional Certifications</h3><div class="certs">
    <div class="card cert"><b>IBM Business Analyst Professional Certificate</b><div class="m">Issued Feb 2026 • Credential ID: R2LGS6OESHR1</div><p>Comprehensive training spanning process modeling, requirements elicitation, stakeholder engagement, and data storytelling (Health First Project).</p></div>
    <div class="card cert"><b>Lean Six Sigma Foundations</b><div class="m">Issued Sep 2025</div><p>Process optimization, waste reduction, and structured operational quality frameworks.</p></div>
    <div class="card cert"><b>Data Visualization &amp; Dashboard Essentials</b><div class="m">Issued Sep 2025</div><p>Advanced dashboard design principles and interactive visual storytelling.</p></div>
    <div class="card cert"><b>Power BI Data Analysis &amp; Dashboarding</b><div class="m">Issued 2024</div><p>Data modelling, DAX and interactive Power BI reporting.</p></div>
-   <div class="card cert"><b>Salesforce Certified Tableau Data Analyst</b><div class="m">Learning path in progress • Exam pending</div><p>Working toward the certification alongside my role at Apple: data preparation, analysis and dashboarding in Tableau.</p></div></div>
+   <div class="card cert"><b>Salesforce Certified Tableau Data Analyst</b><div class="m">Learning path in progress • Exam pending</div><p>Working toward the certification alongside my role at Apple: data preparation, analysis and dashboarding in Tableau.</p></div></div></div>
  </div>
 </div></section>
 
