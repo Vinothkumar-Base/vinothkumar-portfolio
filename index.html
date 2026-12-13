@@ -139,6 +139,74 @@ blockquote em{color:var(--acc2)}
 .ct{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font-size:.78rem;color:var(--mute)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+
+/* ===== storytelling upgrade ===== */
+.me{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}.me .badge{margin:0}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;padding:3px;background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 10px 30px -10px var(--acc)}
+@media(max-width:560px){.avatar{width:80px;height:80px}}
+.journey{margin:0 auto 46px;padding:22px 24px 14px}
+.journey .jt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.journey .jt b{font:600 .95rem "Chakra Petch",sans-serif}
+.journey .lg{display:flex;gap:14px;flex-wrap:wrap;font-size:.74rem;color:var(--mute)}
+.journey .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.journey svg{width:100%;height:auto;display:block;overflow:visible}
+.jscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:700px){.journey svg{min-width:680px}.jscroll::after{content:"Swipe to explore →";display:block;font-size:.72rem;color:var(--mute);margin-top:4px}}
+.journey .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.journey.in .bar{transform:scaleX(1)}
+.journey .lbl{font:500 10.5px Inter,sans-serif;fill:var(--ink)}
+.journey .sm{font:400 9.5px Inter,sans-serif;fill:var(--mute)}
+.journey .ax line{stroke:var(--line)}.journey .ax text{font:500 9.5px "Chakra Petch",sans-serif;fill:var(--mute)}
+.journey .now{fill:var(--acc);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.apple-viz{margin:16px 0}.apple-viz .kpis{margin:0 0 14px}
+.apple-viz>div:last-child{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:4px 22px;align-items:center}
+.apple-viz .curve{max-width:none;margin:0;grid-row:1/3}.apple-viz .row{align-self:end;margin:0!important}.apple-viz #cvout{align-self:start}
+.story{margin:16px 0 6px;padding:16px 18px;border:1px dashed var(--line);border-radius:14px;background:color-mix(in srgb,var(--acc2) 4%,transparent)}
+.story h4{font:600 .78rem "Chakra Petch",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);margin-bottom:10px}
+.story .note{font-size:.74rem;color:var(--mute);margin-top:8px}
+.pc{max-width:560px;display:grid;grid-template-columns:1fr auto 1fr;gap:6px 12px;align-items:center;font:500 .82rem "Chakra Petch",monospace}
+.pc span{padding:4px 10px;border-radius:7px;opacity:0;transform:translateX(-8px);transition:.45s}
+.pc .raw{background:color-mix(in srgb,var(--acc) 10%,transparent);color:var(--acc);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--acc) 60%,transparent)}
+.pc .ok{background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ok)}
+.pc .arr{color:var(--mute);background:none}
+.in .pc span{opacity:1;transform:none}
+.bars{display:grid;gap:8px;font-size:.8rem;color:var(--mute)}
+.bars .r{display:grid;grid-template-columns:150px 1fr 44px;gap:10px;align-items:center}
+.bars .t{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bars .f{height:100%;width:0;border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.in .bars .f{width:var(--w)}
+.bars b{font:600 .85rem "Chakra Petch",sans-serif;color:var(--ink);text-align:right}
+.ladder{display:flex;align-items:flex-end;gap:8px;margin:4px 0 2px}
+.ladder .st{flex:1;border-radius:10px 10px 4px 4px;padding:8px 10px;font-size:.76rem;color:#fff;transform:scaleY(0);transform-origin:bottom;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.in .ladder .st{transform:scaleY(1)}
+.ladder .st b{display:block;font:600 .82rem "Chakra Petch",sans-serif}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+.minis div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.minis b{font:700 1.35rem "Chakra Petch",sans-serif;color:var(--acc2);display:block;line-height:1.1}
+.minis small{color:var(--mute);font-size:.72rem}
+.hl{display:flex;align-items:baseline;gap:12px;margin:10px 0 12px;padding:12px 14px;border-radius:12px;background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 10%,transparent),transparent)}
+.hl b{font:700 2.2rem "Chakra Petch",sans-serif;color:var(--acc);line-height:1}
+.hl span{font-size:.85rem;color:var(--mute)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.acts div{border-radius:12px;padding:12px;border:1px solid var(--line);position:relative}
+.acts div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--mute);font-weight:700}
+.acts b{font:600 .72rem "Chakra Petch",sans-serif;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:3px}
+.acts span{font-size:.8rem;color:var(--mute)}
+.beyond{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px;align-items:stretch;text-align:left}
+.beyond .card blockquote{text-align:left;margin:0 0 18px;font-size:1rem;max-width:none}
+.vals{display:grid;gap:10px;margin-bottom:18px}
+.vals>div{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;font-size:.9rem;color:var(--mute)}
+.vals i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc2) 12%,transparent);color:var(--acc2);font-weight:700}
+.vals strong{color:var(--ink);display:block;font-size:.9rem}
+.beyond .auto{grid-template-columns:1fr;padding:28px;height:100%}
+.beyond>.card{display:flex;flex-direction:column}.beyond .pill{margin-top:auto;align-self:flex-start}
+.recog{display:grid;gap:8px;margin:4px 0 20px}.recog div{display:flex;gap:10px;align-items:center;font-size:.86rem;color:var(--mute)}.recog b{color:#f5a524;font-size:1rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.tools .chip{cursor:default}
+.beyond .auto svg{max-width:220px}
+@media(max-width:820px){.beyond{grid-template-columns:1fr}.apple-viz>div:last-child{grid-template-columns:1fr}.apple-viz .curve{grid-row:auto}}
+@media(max-width:560px){.minis{grid-template-columns:1fr}.acts{grid-template-columns:1fr}.acts div::after{display:none}.journey{padding:18px 14px 10px}.bars .r{grid-template-columns:90px 1fr 40px}}
+@media(prefers-reduced-motion:reduce){.journey .bar,.pc span,.ladder .st{transform:none!important;opacity:1!important}.bars .f{width:var(--w)!important}.journey .now{animation:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -147,13 +215,13 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 <div id="prog"></div>
 <nav><div class="wrap">
  <a href="#top" class="logo"><i></i>VV.</a>
- <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills &amp; Certs</a><a href="#ethos">Work Ethic</a><a href="#contact">Contact</a></div>
+ <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills &amp; Certs</a><a href="#ethos">Beyond</a><a href="#contact">Contact</a></div>
  <div class="navr"><button id="mb" aria-label="Open menu" aria-expanded="false">☰</button><button id="th" aria-label="Toggle light or dark theme">◐</button><a class="btn p" href="mailto:vvk.vishnu1998@gmail.com">Let’s Talk</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
  <div>
-  <span class="badge">Stamp 1G • Full Work Rights (No Employment Permit Required)</span>
+  <div class="me"><img class="avatar" src="assets/profile.jpg" width="96" height="96" alt="Vinothkumar Vijayan at MSc graduation, University College Cork"><span class="badge">Stamp 1G • Full Work Rights (No Employment Permit Required)</span></div>
   <h1>Hi, I’m <span>Vinothkumar Vijayan</span></h1>
   <p class="lead">Data &amp; Business Analyst specializing in enterprise analytics, EMEIA stakeholder management, and AI-augmented data engineering. MSc in Business Analytics from UCC.</p>
   <div class="row"><a class="btn p" href="#projects">View Projects →</a><a class="btn" href="#contact">Get in Touch</a></div>
@@ -189,13 +257,17 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 </div></section>
 
 <section id="experience"><div class="wrap">
- <div class="center"><div class="eyebrow">02 · Race Log</div><h2>Professional Experience</h2><p class="sub">Four roles, one direction: from operations to analytics.</p></div>
+ <div class="center"><div class="eyebrow">02 · Race Log</div><h2>Professional Experience</h2><p class="sub">Six years, one direction: from the shop floor and project rooms to data and analytics.</p></div>
+ <div class="card journey rv" role="img" aria-label="Career timeline 2020 to 2026: engineering at Air Liquide, project coordination at Emerson, an upskilling break, analytics at EY, operations at McDonald's during the MSc, and data analytics at Apple.">
+  <div class="jt"><b>Career journey at a glance</b><div class="lg"><span><i style="background:#94a3b8"></i>Engineering &amp; ops</span><span><i style="background:var(--acc2)"></i>Project coordination</span><span><i style="background:var(--acc)"></i>Analytics</span><span><i style="background:transparent;border:1.5px dashed var(--mute)"></i>Upskilling</span></div></div>
+  <div class="jscroll"><svg id="jsvg" viewBox="0 0 1000 250"></svg></div>
+ </div>
  <div class="tl">
   <div class="job cur rv"><div class="jh"><h3>TARS Matching Analyst (Data Analyst)</h3><span class="date">Aug 2026 – Present</span></div>
    <div class="org">Apple • Cork, Ireland</div>
    <p style="color:var(--mute);font-size:.92rem">Matching, validating and quality-checking data at scale. When matches go off, I work closely with AAR partners across the EMEIA region to resolve the resulting operational and data queries under strict SLAs.</p>
-   <div class="kpis"><div class="kpi"><b data-c="550" data-s="+">0</b><small>Queries Handled</small></div><div class="kpi"><b data-c="75" data-s="+ Live">0</b><small>EMEIA Partners (130+ total)</small></div><div class="kpi"><b data-c="95" data-s="%">0</b><small>7-Day Closure Rate</small></div></div>
-   <svg class="curve" viewBox="0 0 300 135" role="img" aria-label="Cumulative closure rate: 73% in 2 days, 90% in 5 days, 95% in 7 days">
+   <div class="apple-viz"><div class="kpis"><div class="kpi"><b data-c="550" data-s="+">0</b><small>Queries Handled</small></div><div class="kpi"><b data-c="75" data-s="+ Live">0</b><small>EMEIA Partners (130+ total)</small></div><div class="kpi"><b data-c="95" data-s="%">0</b><small>7-Day Closure Rate</small></div></div>
+   <div><svg class="curve" viewBox="0 0 300 135" role="img" aria-label="Cumulative closure rate: 73% in 2 days, 90% in 5 days, 95% in 7 days">
     <defs><linearGradient id="ca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b5c" stop-opacity=".3"/><stop offset="1" stop-color="#ff3b5c" stop-opacity="0"/></linearGradient></defs>
     <line x1="10" y1="10" x2="290" y2="10"/><line x1="10" y1="60" x2="290" y2="60"/><line x1="10" y1="110" x2="290" y2="110"/>
     <path class="ar" d="M10 110L90 37L210 20L290 15V110Z"/>
@@ -204,17 +276,34 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
     <text x="90" y="30" text-anchor="middle">73% · 2 days</text><text x="210" y="13" text-anchor="middle">90% · 5 days</text><text x="276" y="30" text-anchor="end">95% · 7 days</text>
     <text x="10" y="127">Day 0</text><text x="290" y="127" text-anchor="end">Day 7</text>
    </svg>
-   <div class="row" style="gap:8px;margin-bottom:6px"><button class="chip" data-cv="73% of partner queries closed within 2 days" aria-pressed="false">2 days</button><button class="chip" data-cv="90% of partner queries closed within 5 days" aria-pressed="false">5 days</button><button class="chip" data-cv="95% of partner queries closed within 7 days" aria-pressed="false">7 days</button></div><p id="cvout" class="hd" style="color:var(--acc);font-size:.95rem;margin-bottom:12px" aria-live="polite">Tap a milestone to see the closure rate.</p>
-   <ul><li>Achieved high efficiency benchmarks: 73% closure rate in 2 days, 90% in 5 days, and 95% in 7 days.</li><li>Reached full operational performance metrics early in the role.</li><li>Led postcode data-quality fixes for ~1,500 Slovak and 3,500+ Czech records (Czechia in progress): normalised every variant (missing leading zeros, NN NNN, NNNN, the official NNN NN, text in postcode fields) to a single NNNNN key to improve ML matching and search, and corrected SK/CZ country-code mix-ups.</li></ul></div>
+   <div class="row" style="gap:8px;margin-bottom:6px"><button class="chip" data-cv="73% of partner queries closed within 2 days" aria-pressed="false">2 days</button><button class="chip" data-cv="90% of partner queries closed within 5 days" aria-pressed="false">5 days</button><button class="chip" data-cv="95% of partner queries closed within 7 days" aria-pressed="false">7 days</button></div><p id="cvout" class="hd" style="color:var(--acc);font-size:.95rem;margin-bottom:12px" aria-live="polite">Tap a milestone to see the closure rate.</p></div></div>
+   <ul><li>Reached full operational performance metrics early in the role.</li><li>Led postcode data-quality fixes for ~1,500 Slovak and 3,500+ Czech records (Czechia in progress): normalised every variant (missing leading zeros, NN NNN, NNNN, the official NNN NN, text in postcode fields) to a single NNNNN key to improve ML matching and search, and corrected SK/CZ country-code mix-ups.</li></ul>
+   <div class="story rv"><h4>Data story · postcode clean-up</h4>
+    <div class="pc">
+     <span class="raw">811 01</span><span class="arr">→</span><span class="ok">81101 · SK</span>
+     <span class="raw">1001</span><span class="arr">→</span><span class="ok">01001 · SK</span>
+     <span class="raw">81 101</span><span class="arr">→</span><span class="ok">81101 · SK</span>
+     <span class="raw">"Bratislava"</span><span class="arr">→</span><span class="ok">flagged for review</span>
+     <span class="raw">110 00 · SK</span><span class="arr">→</span><span class="ok">11000 · CZ</span>
+    </div>
+    <div class="minis"><div><b data-c="1500" data-s="">0</b><small>~Slovak records normalised</small></div><div><b data-c="3500" data-s="+">0</b><small>Czech records (in progress)</small></div><div><b>1</b><small>single NNNNN key for ML matching &amp; search</small></div></div>
+    <p class="note">Illustrative examples of the formats fixed, not real records.</p></div>
+  </div>
 
   <div class="job rv"><div class="jh"><h3>Advanced Analyst</h3><span class="date">Jun 2023 – Aug 2024</span></div><div class="org">EY Global Delivery Services • Bangalore, India</div>
-   <ul><li>Built and maintained internal Power BI dashboards, reducing manual reporting workload by 50% across the team.</li><li>Partnered directly with Engagement Managers and Partners on engagement lifecycles, from pricing plans and document management through executive reporting.</li><li>Researched prospective clean-energy clients (EV, green diesel, aviation, renewable energy) and delivered actionable intelligence briefs.</li><li>Built a pipeline of opportunities from EU and German federal grant and incentive programmes for e-mobility, fuel conversion and renewable energy companies, and ran a weekly company news watchlist circulated to internal teams.</li></ul><p style="margin-top:12px;border-left:3px solid var(--acc);padding-left:14px;color:var(--mute);font-size:.9rem"><strong style="color:var(--ink)">Recognition:</strong> GSA partners commended this work and approached me directly for further projects of the same type. Rated a distinguished performer at annual appraisal.</p></div>
+   <ul><li>Built and maintained internal Power BI dashboards, reducing manual reporting workload by 50% across the team.</li><li>Partnered directly with Engagement Managers and Partners on engagement lifecycles, from pricing plans and document management through executive reporting.</li><li>Researched prospective clean-energy clients (EV, green diesel, aviation, renewable energy) and delivered actionable intelligence briefs.</li><li>Built a pipeline of opportunities from EU and German federal grant and incentive programmes for e-mobility, fuel conversion and renewable energy companies, and ran a weekly company news watchlist circulated to internal teams.</li></ul><p style="margin-top:12px;border-left:3px solid var(--acc);padding-left:14px;color:var(--mute);font-size:.9rem"><strong style="color:var(--ink)">Recognition:</strong> GSA partners commended this work and approached me directly for further projects of the same type. Rated a distinguished performer at annual appraisal.</p>
+   <div class="story rv"><h4>Data story · reporting automation</h4>
+    <div class="bars"><div class="r"><span>Manual effort before</span><div class="t"><div class="f" style="--w:100%;background:var(--mute)"></div></div><b>100%</b></div>
+    <div class="r"><span>After Power BI</span><div class="t"><div class="f" style="--w:50%;background:var(--acc)"></div></div><b>50%</b></div></div></div></div>
 
   <div class="job rv"><div class="jh"><h3>Area Leader (Operations)</h3><span class="date">Nov 2024 – Aug 2026</span></div><div class="org">McDonald’s Ireland • Cork, Ireland</div>
-   <ul><li>Progressed from Crew Member to Area Leader within 15 months while completing a full-time MSc.</li><li>Named Employee of the Month (Ballincollig, November 2025) for exceptional performance and dedication.</li><li>Managed operations for a team of 15+ staff, training incoming team leads and ensuring daily compliance.</li></ul></div>
+   <ul><li>Progressed from Crew Member to Area Leader within 15 months while completing a full-time MSc.</li><li>Named Employee of the Month (Ballincollig, November 2025) for exceptional performance and dedication.</li><li>Managed operations for a team of 15+ staff, training incoming team leads and ensuring daily compliance.</li></ul>
+   <div class="story rv"><h4>Data story · 15 months, three promotions' worth of trust</h4>
+    <div class="ladder"><div class="st" style="height:44px;background:#94a3b8"><b>Crew Member</b>Nov 2024</div><div class="st" style="height:66px;background:var(--acc2);transition-delay:.2s"><b>Crew Trainer</b>trains new starters</div><div class="st" style="height:92px;background:var(--acc);transition-delay:.4s"><b>Area Leader</b>15+ team · ★ Employee of the Month</div></div></div></div>
 
   <div class="job rv"><div class="jh"><h3>Project Administrator</h3><span class="date">Nov 2020 – Mar 2022</span></div><div class="org">Emerson Process Management • Chennai, India</div>
-   <ul><li>Coordinated 5 concurrent engineered-to-order projects, including 3 client packages of €110,000 each, and served as primary documentation coordinator on the Linde Amur project (also supported IOCL, Thyssenkrupp and Koch).</li><li>Delivered PMO-style coordination across the project lifecycle, stepping in to run PM tasks when the project manager was unavailable.</li><li>Expedited procurement and manufacturing across buyers and valve plants, escalating delays to keep milestones on track.</li><li>Tracked specification sheets, drawings, and inspection test plans in SAP ERP and produced monthly progress reports.</li></ul></div>
+   <ul><li>Coordinated 5 concurrent engineered-to-order projects, including 3 client packages of €110,000 each, and served as primary documentation coordinator on the Linde Amur project (also supported IOCL, Thyssenkrupp and Koch).</li><li>Delivered PMO-style coordination across the project lifecycle, stepping in to run PM tasks when the project manager was unavailable.</li><li>Expedited procurement and manufacturing across buyers and valve plants, escalating delays to keep milestones on track.</li><li>Tracked specification sheets, drawings, and inspection test plans in SAP ERP and produced monthly progress reports.</li></ul>
+   <div class="minis rv"><div><b data-c="5" data-s="">0</b><small>concurrent engineered-to-order projects</small></div><div><b>3 × €110k</b><small>client packages delivered</small></div><div><b>1</b><small>flagship: Linde Amur documentation lead</small></div></div></div>
  </div>
 </div></section>
 
@@ -226,16 +315,19 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
  <div class="center"><div class="eyebrow">03 · Build Sheet</div><h2>Featured Projects</h2><p class="sub">Modern data visualization pipelines and AI-augmented applications.</p></div>
  <div class="grid2">
   <div class="card proj rv"><div><span class="tg">AI Product · Personal Finance</span><h3>ReceiptVault: your money, in plain sight</h3>
+   <div class="hl"><b data-c="269" data-s="">0</b><span>automated tests guard every total, behind a €1 budget kill switch</span></div>
    <p>Bank apps tell you where you spent money, not what you bought. ReceiptVault fills that gap. Snap a receipt, send a voice note or type a line in Telegram, and within seconds it&rsquo;s read item by item, checked for arithmetic errors and added to your ledger. The dashboard turns that into a story: whether you&rsquo;re on track this month, what changed compared with your normal, where every euro of income went, and what you can safely spend today. You can also ask it questions in plain English.</p>
    <p>Under the hood: Gemini for extraction (with automatic model failover), Python for every calculation, PostgreSQL with per-user isolation, and a serverless bot on Google Cloud Run protected by a tripwire and a &euro;1 budget kill switch. Built with a &ldquo;trust first&rdquo; mindset: encrypted backups, no stored images, honest privacy documentation, and 269 automated tests.</p>
    <div class="tags"><span class="chip">Python</span><span class="chip">Gemini API</span><span class="chip">Pydantic</span><span class="chip">Supabase (PostgreSQL)</span><span class="chip">Streamlit</span><span class="chip">Plotly</span><span class="chip">Google Cloud Run</span><span class="chip">FastMCP</span><span class="chip">GitHub Actions</span><span class="chip">pytest</span></div></div>
   <div class="pf"><span class="st">● Interactive Demo · no sign-up</span><a href="https://receiptvault.streamlit.app/?vault=RV-DEMO-2026-LIVE" target="_blank" rel="noopener">Try the Live Demo →</a></div></div>
   <div class="card proj rv"><div><span class="tg">Business Analysis · Healthcare Ops</span><h3>HealthFirst: where a hospital&rsquo;s day goes wrong</h3>
+   <div class="hl"><b data-c="47" data-s="%">0</b><span>of achievable capacity lost, surfaced from 200 appointments (387 idle hours)</span></div>
    <p>A hospital with long waits, overbooking and patchy communication. I ran it as a full business analysis engagement, from the BRD and stakeholder mapping through AS-IS/TO-BE BPMN process models and a risk register, to a four-page dashboard that puts numbers on the problem. Of 200 appointments, only 28% were completed, with cancellations, no-shows and reschedules each at 22&ndash;23%. Demand clusters at the 18:00 evening peak, General Medicine has the longest waits (43.9 min) and lowest satisfaction, and 387 idle resource hours mean nearly half (47%) of achievable capacity is lost.</p>
    <p>Under the hood: Excel data cleaning (deduplication, standardised dates, INDEX-MATCH joins), derived status flags and hour-of-day fields, utilisation and capacity-leakage logic, and drill-down pages for CSAT, Scheduling and Resource Utilization. Recommendations: spread the evening peak into schedule gaps, redesign the General Medicine workflow, integrate a Hospital Information System and add no-show forecasting. Capstone for the IBM Business Analyst Professional Certificate, on a simulated case dataset.</p>
    <div class="tags"><span class="chip">Looker Studio</span><span class="chip">Excel</span><span class="chip">BRD</span><span class="chip">BPMN</span><span class="chip">Stakeholder Analysis</span><span class="chip">Risk Management</span><span class="chip">KPI Design</span></div></div>
    <div class="pf"><span class="st">● Interactive Demo · 4 pages</span><span style="display:flex;gap:14px;flex-wrap:wrap"><a href="https://datastudio.google.com/reporting/3c01215d-16ca-4114-b158-0f875d8b2ee6/page/W5hoF" target="_blank" rel="noopener">Explore the Dashboard ↗</a><a href="https://github.com/Vinothkumar-Base/healthfirst-care-operational-transformation" target="_blank" rel="noopener">Deliverables ↗</a></span></div></div>
   <div class="card proj rv" style="grid-column:1/-1"><div><span class="tg">Analytics Application · Education Policy</span><h3>Bogotá Concession Schools: where should the next peso go?</h3>
+   <div class="acts"><div style="border-color:color-mix(in srgb,var(--acc2) 45%,var(--line))"><b style="color:var(--acc2)">1 · Describe</b><span>Saber 11 results, rankings &amp; poverty, mapped</span></div><div style="border-color:color-mix(in srgb,var(--ok) 45%,var(--line))"><b style="color:var(--ok)">2 · Predict</b><span>SARIMAX forecasts, clustering, classifiers</span></div><div style="border-color:color-mix(in srgb,var(--acc) 45%,var(--line))"><b style="color:var(--acc)">3 · Prescribe</b><span>Budget optimiser for the biggest impact</span></div></div>
    <p>Bogotá hands some public schools to private operators through its Concession School Program. Our MSc capstone asked how those schools perform and where investment should go next. The app tells the story in three acts: <strong>what happened</strong> (Saber 11 results, rankings and poverty by locality, on maps), <strong>what&rsquo;s likely next</strong> (score forecasts, clustering that flags vulnerable schools, and ranking classifiers), and <strong>what to do</strong> (a budget optimiser that allocates funding where it has the most impact). Aligned with SDG 4 (Quality Education) and SDG 10 (Reduced Inequalities).</p>
    <p><strong>My part:</strong> I built the Descriptive page and led the full integration, reworking each teammate&rsquo;s predictive and prescriptive code into one consistent app with a shared data pipeline and a single narrative from problem to recommendation, then deployed it on Streamlit Cloud. The app sleeps when idle, so allow a few seconds for it to wake.</p>
    <div class="tags"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">pandas</span><span class="chip">Plotly</span><span class="chip">GeoJSON Maps</span><span class="chip">SARIMAX</span><span class="chip">K-Means</span><span class="chip">XGBoost</span><span class="chip">PuLP Optimisation</span><span class="chip">MSc Capstone</span></div></div>
@@ -251,7 +343,10 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
    <div class="sk"><div><span>Python (AI-augmented development)</span><em>AI-AUGMENTED</em></div><div class="seg" data-l="10"></div></div>
    <div class="sk"><div><span>Tableau &amp; Power BI (DAX, Modeling)</span><em>PROFICIENT</em></div><div class="seg" data-l="15"></div></div>
    <div class="sk"><div><span>Excel (Power Query, Pivot Tables)</span><em>EXPERT</em></div><div class="seg" data-l="19"></div></div>
-   <div class="sk"><div><span>Requirements Gathering &amp; Stakeholder Management</span><em>EXPERT</em></div><div class="seg" data-l="18"></div></div></div>
+   <div class="sk"><div><span>Requirements Gathering &amp; Stakeholder Management</span><em>EXPERT</em></div><div class="seg" data-l="18"></div></div>
+   <h3 class="sh hd" style="margin-top:30px">Tools I use day to day</h3>
+   <div class="tools"><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Looker Studio</span><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Streamlit</span><span class="chip">Plotly</span><span class="chip">Supabase</span><span class="chip">Gemini API</span><span class="chip">SAP ERP</span><span class="chip">BPMN</span><span class="chip">Git &amp; GitHub</span></div>
+  </div>
   <div><h3 class="sh hd">Professional Certifications</h3><div class="certs">
    <div class="card cert"><b>IBM Business Analyst Professional Certificate</b><div class="m">Issued Feb 2026 • Credential ID: R2LGS6OESHR1</div><p>Comprehensive training spanning process modeling, requirements elicitation, stakeholder engagement, and data storytelling (Health First Project).</p></div>
    <div class="card cert"><b>Lean Six Sigma Foundations</b><div class="m">Issued Sep 2025</div><p>Process optimization, waste reduction, and structured operational quality frameworks.</p></div>
@@ -261,24 +356,23 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
  </div>
 </div></section>
 
-<section id="ethos"><div class="wrap center">
- <div class="eyebrow">05 · Driving Principle</div><h2 style="margin-bottom:22px">Work Ethic &amp; Philosophy</h2>
- <blockquote>Inspired by the philosophy of builders like Jensen Huang, for whom <em>no task is beneath you</em>. Whether sweeping kitchen floors and managing rushes at McDonald’s while finishing a full-time master’s degree, or diving deep into EMEIA partner data queries at Apple, I believe in absolute ownership, relentless adaptability, and executing to the highest standard regardless of role or level.</blockquote>
- <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:0 auto 34px;text-align:left">
-  <div class="card rv"><div class="eyebrow" style="margin-bottom:6px">Quality</div><p style="color:var(--mute);font-size:.92rem">Quality means doing the right thing even when no one is watching.</p></div>
-  <div class="card rv"><div class="eyebrow" style="margin-bottom:6px">Ownership</div><p style="color:var(--mute);font-size:.92rem">Work is an autograph: every deliverable should carry my name with pride.</p></div>
-  <div class="card rv"><div class="eyebrow" style="margin-bottom:6px">Team</div><p style="color:var(--mute);font-size:.92rem">A reliable, kind and humble team player who lifts the people around me.</p></div>
- </div>
- <span class="pill">⚡ High adaptability • Quick learner • Value-driven delivery</span>
-</div></section>
-
-<section id="media"><div class="wrap">
- <div class="auto rv">
-  <div><div class="eyebrow">Beyond the Data</div><h2>Automotive Media</h2>
+<section id="ethos"><div class="wrap">
+ <div class="center"><div class="eyebrow">05 · Beyond the CV</div><h2>How I Work &amp; What Drives Me</h2></div>
+ <div class="beyond">
+  <div class="card rv"><div class="eyebrow">Work ethic</div>
+   <blockquote>Inspired by builders like Jensen Huang, for whom <em>no task is beneath you</em>. Whether sweeping kitchen floors at McDonald&rsquo;s while finishing a full-time master&rsquo;s, or digging into EMEIA partner data at Apple, I believe in absolute ownership and executing to the highest standard, whatever the role.</blockquote>
+   <div class="vals"><div><i>Q</i><div><strong>Quality</strong>Doing the right thing even when no one is watching.</div></div><div><i>O</i><div><strong>Ownership</strong>Work is an autograph: every deliverable should carry my name with pride.</div></div><div><i>T</i><div><strong>Team</strong>A reliable, kind and humble team player who lifts the people around me.</div></div></div>
+   <div class="eyebrow" style="margin-top:4px">Recognition so far</div>
+   <div class="recog"><div><b>★</b>Distinguished performer at annual appraisal, EY</div><div><b>★</b>GSA partners came back for repeat grant-research projects, EY</div><div><b>★</b>Employee of the Month, McDonald&rsquo;s Ballincollig (Nov 2025)</div></div>
+   <span class="pill">⚡ High adaptability • Quick learner • Value-driven delivery</span>
+  </div>
+  <div class="auto rv">
+  <div><div class="eyebrow">Beyond the Data</div><h3 style="font-size:1.5rem">Automotive Media</h3>
    <p>Away from the dashboards, I run an automotive media handle shooting photo and video content across motorsport and car culture. The same eye for detail, storytelling and consistency that goes into a clean report goes into a clean edit.</p>
    <p style="border-left:3px solid var(--acc);padding:2px 0 2px 14px;font-size:.92rem"><strong style="color:var(--ink)">Fun fact:</strong> the word “dashboard” began on horse-drawn carriages, as a board that stopped mud being dashed up by the horses’ hooves. It then moved into cars as the instrument panel, and later gave its name to the analytics dashboards I build today. I love both worlds.</p><div class="row" style="gap:9px"><span class="chip">Red Bull</span><span class="chip">Cannonball</span><span class="chip">Bimmerfest</span></div>
    <a class="btn" style="margin-top:16px" href="https://www.instagram.com/vvolf_media" target="_blank" rel="noopener">View my content on Instagram ↗</a></div>
   <svg viewBox="0 0 200 130" aria-hidden="true"><path class="rd" d="M12 118A88 88 0 0 1 188 118"/><path class="ac" d="M12 118A88 88 0 0 1 150 44"/><g stroke="var(--mute)" stroke-width="1.5" opacity=".5" id="t2"></g><line x1="100" y1="118" x2="150" y2="62" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="118" r="7" fill="var(--acc)"/><text x="100" y="100" text-anchor="middle" font-size="7" letter-spacing="2" style="fill:var(--mute)">×1000 RPM</text></svg>
+ </div>
  </div>
 </div></section>
 
@@ -289,6 +383,18 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 <footer>© 2026 Vinothkumar Vijayan. Built with modern web standards.</footer>
 
 <script>
+
+(function(){var g=document.getElementById('jsvg');if(!g)return;
+var X0=2020+5/12,X1=2027,L=210,R=985,W=R-L;function x(y,m){return L+((y+(m-1)/12)-X0)/(X1-X0)*W}
+var C={eng:'#94a3b8',pmo:'var(--acc2)',an:'var(--acc)',br:'none'};
+var rows=[['Air Liquide','Engineer, assembly & testing',2020,6,2020,9,'eng'],['Emerson','Project Administrator (PMO)',2020,11,2022,3,'pmo'],['Career break','SQL, Python & BI upskilling',2022,3,2023,6,'br'],['EY GDS','Advanced Analyst',2023,6,2024,8,'an'],["McDonald's",'Area Leader, part-time alongside MSc',2024,11,2026,8,'eng'],['Apple','TARS Matching Analyst',2026,8,2026,12,'an']];
+var h='<g class="ax">';for(var y=2021;y<=2026;y++){var xx=x(y,1);h+='<line x1="'+xx+'" y1="6" x2="'+xx+'" y2="214" stroke-dasharray="2 4"/><text x="'+xx+'" y="232" text-anchor="middle">'+y+'</text>'}h+='</g>';
+rows.forEach(function(r,i){var y=10+i*34,a=x(r[2],r[3]),b=x(r[4],r[5]+1),c=C[r[6]];
+ h+='<text class="lbl" x="0" y="'+(y+12)+'">'+r[0]+'</text><text class="sm" x="0" y="'+(y+25)+'">'+r[1]+'</text>';
+ h+='<rect class="bar" x="'+a.toFixed(1)+'" y="'+(y+4)+'" width="'+Math.max(b-a,6).toFixed(1)+'" height="18" rx="6" style="fill:'+c+';transition-delay:'+(i*.18)+'s'+(r[6]==='br'?';stroke:var(--mute);stroke-dasharray:4 3;stroke-width:1.5':'')+'"><title>'+r[0]+': '+r[1]+'</title></rect>';
+ if(i===rows.length-1)h+='<circle class="now" cx="'+b.toFixed(1)+'" cy="'+(y+13)+'" r="5"/><text class="sm" x="'+(b-8).toFixed(1)+'" y="'+(y-2)+'" text-anchor="end">now</text>'});
+var mx=x(2025,7);h+='<g><line x1="'+mx+'" y1="6" x2="'+mx+'" y2="214" stroke="var(--ok)" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M'+mx+' 207l7 7-7 7-7-7z" fill="var(--ok)"/><text class="sm" x="'+(mx-10)+'" y="218" text-anchor="end" style="fill:var(--ok);font-weight:600">MSc Business Analytics, UCC · 2:1 · 2025</text></g>';
+g.innerHTML=h})();
 (function(){
 var d=document,root=d.documentElement;
 function ticks(id,n,cx,cy,r1,r2,a0,a1){var g=d.getElementById(id),s='';for(var i=0;i<=n;i++){var a=(a0+(a1-a0)*i/n)*Math.PI/180;s+='<line x1="'+(cx+r1*Math.cos(a)).toFixed(1)+'" y1="'+(cy-r1*Math.sin(a)).toFixed(1)+'" x2="'+(cx+r2*Math.cos(a)).toFixed(1)+'" y2="'+(cy-r2*Math.sin(a)).toFixed(1)+'"/>'}g.innerHTML=s}
@@ -298,7 +404,7 @@ d.getElementById('th').onclick=function(){var dark=root.dataset.theme?root.datas
 var pr=d.getElementById('prog');
 function sc(){var h=root.scrollHeight-innerHeight;pr.style.width=(h>0?scrollY/h*100:0)+'%'}
 addEventListener('scroll',sc,{passive:true});sc();
-function count(el,to,suf,dur){var t0=null;function f(t){t0=t0||t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function count(el,to,suf,dur){var t0=null;function f(t){t0=t0||t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en')+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');
  t.querySelectorAll('[data-c]').forEach(function(k){count(k,+k.dataset.c,k.dataset.s||'',1400)});
  t.querySelectorAll('.seg').forEach(function(s){var l=+s.dataset.l;s.querySelectorAll('i').forEach(function(b,i){if(i<l)setTimeout(function(){b.classList.add('f')},i*45)})});
