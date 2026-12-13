@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vinothkumar Vijayan | Data &amp; Business Analyst</title>
 <meta name="description" content="Data &amp; Business Analyst: enterprise analytics, EMEIA stakeholder management and AI-augmented data engineering.">
-<meta property="og:type" content="website"><meta property="og:title" content="Vinothkumar Vijayan | Data &amp; Business Analyst"><meta property="og:description" content="MSc Business Analytics (UCC). Enterprise analytics, EMEIA stakeholder management and AI-augmented data engineering. Cork, Ireland."><meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:title" content="Vinothkumar Vijayan | Data &amp; Business Analyst"><meta property="og:description" content="MSc Business Analytics (UCC). Enterprise analytics, EMEIA stakeholder management and AI-augmented data engineering. Cork, Ireland."><meta property="og:url" content="https://vinothkumar-base.github.io/vinothkumar-portfolio/"><meta property="og:site_name" content="Vinothkumar Vijayan"><meta property="og:image" content="https://vinothkumar-base.github.io/vinothkumar-portfolio/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vinothkumar Vijayan, Data &amp; Business Analyst: Apple, EY, MSc Business Analytics (UCC)">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vinothkumar Vijayan | Data &amp; Business Analyst"><meta name="twitter:description" content="MSc Business Analytics (UCC). Data analyst at Apple, ex-EY. Cork, Ireland."><meta name="twitter:image" content="https://vinothkumar-base.github.io/vinothkumar-portfolio/assets/og-image.jpg">
+<link rel="canonical" href="https://vinothkumar-base.github.io/vinothkumar-portfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -141,9 +143,20 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 
 /* ===== storytelling upgrade ===== */
+.auto .needle{transform-box:view-box;transform-origin:100px 118px;transform:rotate(-132deg)}
+.auto.in .needle{animation:calib 2.6s cubic-bezier(.45,0,.2,1) .3s forwards}
+@keyframes calib{0%{transform:rotate(-132deg)}42%{transform:rotate(48deg)}55%{transform:rotate(44deg)}62%{transform:rotate(48deg)}100%{transform:rotate(0deg)}}
+.auto .ac{stroke-dasharray:100;stroke-dashoffset:100}
+.auto.in .ac{animation:arcfill 2.6s cubic-bezier(.45,0,.2,1) .3s forwards}
+@keyframes arcfill{0%{stroke-dashoffset:100}42%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+.auto .redline{fill:none;stroke:var(--acc);stroke-width:4;opacity:.25}
+.auto.in .redline{animation:redflash 2.6s .3s}
+@keyframes redflash{35%,62%{opacity:.25}42%,55%{opacity:1;filter:drop-shadow(0 0 6px var(--acc))}}
+@media(prefers-reduced-motion:reduce){.auto .needle{transform:none!important;animation:none!important}.auto .ac{stroke-dashoffset:0!important;animation:none!important}}
+
 .me{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}.me .badge{margin:0}
-.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;padding:3px;background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 10px 30px -10px var(--acc)}
-@media(max-width:560px){.avatar{width:80px;height:80px}}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;padding:4px;background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 10px 30px -10px var(--acc)}
+@media(max-width:560px){.avatar{width:112px;height:112px}}
 .journey{margin:0 auto 46px;padding:22px 24px 14px}
 .journey .jt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
 .journey .jt b{font:600 .95rem "Chakra Petch",sans-serif}
@@ -221,10 +234,10 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 
 <header class="hero" id="top"><div class="wrap">
  <div>
-  <div class="me"><img class="avatar" src="assets/profile.jpg" width="96" height="96" alt="Vinothkumar Vijayan at MSc graduation, University College Cork"><span class="badge">Stamp 1G • Full Work Rights (No Employment Permit Required)</span></div>
+  <div class="me"><img class="avatar" src="assets/profile.jpg" width="150" height="150" alt="Vinothkumar Vijayan at MSc graduation, University College Cork"><span class="badge">Stamp 1G • Full Work Rights (No Employment Permit Required)</span></div>
   <h1>Hi, I’m <span>Vinothkumar Vijayan</span></h1>
   <p class="lead">Data &amp; Business Analyst specializing in enterprise analytics, EMEIA stakeholder management, and AI-augmented data engineering. MSc in Business Analytics from UCC.</p>
-  <div class="row"><a class="btn p" href="#projects">View Projects →</a><a class="btn" href="#contact">Get in Touch</a></div>
+  <div class="row"><a class="btn p" href="#projects">View Projects →</a><a class="btn" href="assets/Vinothkumar_Vijayan_CV.pdf" download>Download CV ↓</a><a class="btn" href="#contact">Get in Touch</a></div>
   <div class="soc"><a href="https://linkedin.com/in/vinothkumarvijayan" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Vinothkumar-Base" target="_blank" rel="noopener">GitHub ↗</a><a href="mailto:vvk.vishnu1998@gmail.com">Email ↗</a></div>
  </div>
  <div class="card dash rv">
@@ -360,8 +373,8 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
  <div class="center"><div class="eyebrow">05 · Beyond the CV</div><h2>How I Work &amp; What Drives Me</h2></div>
  <div class="beyond">
   <div class="card rv"><div class="eyebrow">Work ethic</div>
-   <blockquote>Inspired by builders like Jensen Huang, for whom <em>no task is beneath you</em>. Whether sweeping kitchen floors at McDonald&rsquo;s while finishing a full-time master&rsquo;s, or digging into EMEIA partner data at Apple, I believe in absolute ownership and executing to the highest standard, whatever the role.</blockquote>
-   <div class="vals"><div><i>Q</i><div><strong>Quality</strong>Doing the right thing even when no one is watching.</div></div><div><i>O</i><div><strong>Ownership</strong>Work is an autograph: every deliverable should carry my name with pride.</div></div><div><i>T</i><div><strong>Team</strong>A reliable, kind and humble team player who lifts the people around me.</div></div></div>
+   <blockquote><em>&ldquo;Quality means doing it right when no one is looking.&rdquo;</em> <span style="font-size:.8rem">(often attributed to Henry Ford)</span><br><br>That&rsquo;s the standard I hold myself to, whether I&rsquo;m closing out a rush at McDonald&rsquo;s while finishing a full-time master&rsquo;s, or digging into EMEIA partner data at Apple. No task is too small, ownership is total, and the bar stays the same whatever the role.</blockquote>
+   <div class="vals"><div><i>I</i><div><strong>Integrity</strong>Doing the right thing, even when no one is watching.</div></div><div><i>O</i><div><strong>Ownership</strong>Work is an autograph: every deliverable should carry my name with pride.</div></div><div><i>T</i><div><strong>Team</strong>A reliable, kind and humble team player who lifts the people around me.</div></div></div>
    <div class="eyebrow" style="margin-top:4px">Recognition so far</div>
    <div class="recog"><div><b>★</b>Distinguished performer at annual appraisal, EY</div><div><b>★</b>GSA partners came back for repeat grant-research projects, EY</div><div><b>★</b>Employee of the Month, McDonald&rsquo;s Ballincollig (Nov 2025)</div></div>
    <span class="pill">⚡ High adaptability • Quick learner • Value-driven delivery</span>
@@ -371,14 +384,14 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
    <p>Away from the dashboards, I run an automotive media handle shooting photo and video content across motorsport and car culture. The same eye for detail, storytelling and consistency that goes into a clean report goes into a clean edit.</p>
    <p style="border-left:3px solid var(--acc);padding:2px 0 2px 14px;font-size:.92rem"><strong style="color:var(--ink)">Fun fact:</strong> the word “dashboard” began on horse-drawn carriages, as a board that stopped mud being dashed up by the horses’ hooves. It then moved into cars as the instrument panel, and later gave its name to the analytics dashboards I build today. I love both worlds.</p><div class="row" style="gap:9px"><span class="chip">Red Bull</span><span class="chip">Cannonball</span><span class="chip">Bimmerfest</span></div>
    <a class="btn" style="margin-top:16px" href="https://www.instagram.com/vvolf_media" target="_blank" rel="noopener">View my content on Instagram ↗</a></div>
-  <svg viewBox="0 0 200 130" aria-hidden="true"><path class="rd" d="M12 118A88 88 0 0 1 188 118"/><path class="ac" d="M12 118A88 88 0 0 1 150 44"/><g stroke="var(--mute)" stroke-width="1.5" opacity=".5" id="t2"></g><line x1="100" y1="118" x2="150" y2="62" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="118" r="7" fill="var(--acc)"/><text x="100" y="100" text-anchor="middle" font-size="7" letter-spacing="2" style="fill:var(--mute)">×1000 RPM</text></svg>
+  <svg viewBox="0 0 200 130" aria-hidden="true"><path class="rd" d="M12 118A88 88 0 0 1 188 118"/><path class="ac" pathLength="100" d="M12 118A88 88 0 0 1 150 44"/><path class="redline" d="M171 72A88 88 0 0 1 188 118"/><g stroke="var(--mute)" stroke-width="1.5" opacity=".5" id="t2"></g><line class="needle" x1="100" y1="118" x2="150" y2="62" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="118" r="7" fill="var(--acc)"/><text x="100" y="100" text-anchor="middle" font-size="7" letter-spacing="2" style="fill:var(--mute)">×1000 RPM</text></svg>
  </div>
  </div>
 </div></section>
 
 <section id="contact"><div class="wrap center">
  <div class="eyebrow">06 · Pit Lane</div><h2>Let’s Connect</h2><p class="sub">Open to Data &amp; Business Analyst opportunities across Ireland and remote/hybrid setups.</p>
- <div class="ct"><a class="btn p" href="mailto:vvk.vishnu1998@gmail.com">✉ vvk.vishnu1998@gmail.com</a><a class="btn" href="https://linkedin.com/in/vinothkumarvijayan" target="_blank" rel="noopener">LinkedIn Profile ↗</a></div>
+ <div class="ct"><a class="btn p" href="mailto:vvk.vishnu1998@gmail.com">✉ vvk.vishnu1998@gmail.com</a><a class="btn" href="https://linkedin.com/in/vinothkumarvijayan" target="_blank" rel="noopener">LinkedIn Profile ↗</a><a class="btn" href="assets/Vinothkumar_Vijayan_CV.pdf" download>Download CV (PDF) ↓</a></div>
 </div></section>
 <footer>© 2026 Vinothkumar Vijayan. Built with modern web standards.</footer>
 
