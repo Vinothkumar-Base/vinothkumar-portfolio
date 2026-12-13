@@ -396,6 +396,13 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
 <footer>© 2026 Vinothkumar Vijayan. Built with modern web standards.</footer>
 
 <script>
+// Always open at the top: no restored scroll, no stale #section in the URL.
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+if(location.hash){history.replaceState(null,'',location.pathname+location.search)}
+window.scrollTo(0,0);
+// In-page links scroll smoothly without writing #section into the URL.
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+
 
 (function(){var g=document.getElementById('jsvg');if(!g)return;
 var X0=2020+5/12,X1=2027,L=210,R=985,W=R-L;function x(y,m){return L+((y+(m-1)/12)-X0)/(X1-X0)*W}
